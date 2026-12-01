@@ -7,5 +7,6 @@
   "startVersion": "8.2.22",
   "allowedVersions": "~8.2.22 || >8.3.9",
   "ignoredVersions": [],
-  "reverse": true
+  "reverse": true,
+  "eol": { "product": "php", "stream": "minor" }
 }

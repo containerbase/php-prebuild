@@ -1,6 +1,6 @@
 # containerbase PHP releases
 
-[![build](https://github.com/containerbase/php-prebuild/actions/workflows/build.yml/badge.svg)](https://github.com/containerbase/php-prebuild/actions/workflows/build.yml)
+[![build](https://github.com/containerbase/php-prebuild/actions/workflows/build-push.yml/badge.svg?branch=main)](https://github.com/containerbase/php-prebuild/actions/workflows/build-push.yml?query=branch%3Amain)
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/containerbase/php-prebuild)
 ![License: MIT](https://img.shields.io/github/license/containerbase/php-prebuild)
 
