@@ -35,6 +35,7 @@ apt-get install -q -y \
   libonig-dev \
   libpng-dev \
   libreadline-dev \
+  libsodium-dev \
   libsqlite3-dev \
   libssl-dev \
   libtidy-dev \
