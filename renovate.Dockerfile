@@ -17,7 +17,7 @@ ENV PHP_VERSION=8.3.37
 
 # EOL: 2028-12-31
 # renovate: datasource=docker depName=php versioning=docker
-ENV PHP_VERSION=8.4.28
+ENV PHP_VERSION=8.4.29
 
 # EOL: 2029-12-31
 # renovate: datasource=docker depName=php versioning=docker
